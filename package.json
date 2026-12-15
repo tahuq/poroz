@@ -1,0 +1,5 @@
+{
+  "name": "poroz",
+  "version": "0.1.0",
+  "description": "Tz embed checks for calendar files (typescript, single file, no dependencies)"
+}
